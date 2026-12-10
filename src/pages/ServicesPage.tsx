@@ -194,7 +194,7 @@ function ServicesPage() {
                 <div className="flex flex-col border border-gray-300 bg-white p-8 shadow-sm">
                   <h3 className="mb-4 border-b border-gray-200 pb-3 text-[2.2rem] font-semibold tracking-tight text-navy">On-Demand Nursing</h3>
                   <p className="text-[26px] leading-[3.2rem] text-foreground/90">
-                    When additional support is needed, we can help arrange concierge private duty nursing through Luminate Wellness &amp; Recovery. We coordinate setup for flexible day, night, and live-in shifts for short-term recovery or ongoing care, including medication administration, wound care, vital sign monitoring, IV vitamin and hydration therapy, and physician coordination. Discreet hotel-based care is also available.
+                    When additional support is needed, we can help arrange concierge private duty nursing through Luminate Wellness &amp; Recovery. We coordinate setup for flexible day, night, and live-in shifts for short-term recovery or ongoing care, including medication administration, wound care, vital sign monitoring, IV vitamin and hydration therapy, and physician coordination. Discreet home visits and hotel-based care are also available.
                   </p>
                 </div>
                 <div className="flex flex-col border border-gray-300 bg-white p-8 shadow-sm">
